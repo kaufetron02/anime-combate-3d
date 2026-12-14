@@ -1,0 +1,35 @@
+ANIME COMBATE 3D — PACOTE HTML PWA
+====================================
+
+Conteudo do pacote:
+- index.html               Jogo completo em 3D WebGL (React + Three.js + CSS embutidos)
+- manifest.webmanifest     Configuracao PWA (tela cheia, icones e metadados)
+- sw.js                    Service Worker para cache e execucao 100% offline
+- icon.svg                 Icone vetorial
+- pwa-192x192.png          Icone PWA 192x192
+- pwa-512x512.png          Icone PWA 512x512
+- pwa-maskable-512x512.png Icone adaptavel Android (com margem de seguranca)
+- apple-touch-icon.png     Icone iOS Safari (180x180)
+
+Como jogar localmente ou instalar como PWA:
+1. Extraia todos os arquivos deste ZIP para uma pasta.
+2. Execute um servidor HTTP local na pasta extraida (para habilitar instalacao PWA e Service Worker):
+     npx serve .
+     ou:
+     python3 -m http.server 8080
+   Ou abra index.html diretamente ou publique em qualquer hospedagem estatica (GitHub Pages, Netlify, Vercel).
+
+Modos e Personagens (Arena 360° Campo Verde das Colinas):
+- Showdown 360° (6 Lutadores) e Duelo 1v1 360°
+- Longuinho, Zuco, Uzumaki, Seiya de Pegaso e Eren Yeager (Forma Humana -> Tita de Ataque aos 20s)
+
+Controles no Teclado (PC):
+- Mover 360°: W A S D ou Setas
+- Mirar e Atacar: Mouse / J / K / Z / X / Enter
+- Pular / Pulo Duplo: Espaco
+- Dash rapido: Q ou duplo toque na direcao
+- Poder Especial / Caixa / Defesa: E, L, U, Shift ou Botao Direito
+- Pausa: P ou Esc
+
+Controles Touch (Celular/Tablet):
+- Joystick virtual esquerdo para mover e joystick/botoes direitos para mirar, atacar, pular, dash e especial.
